@@ -16,6 +16,7 @@ phenotype <- fread(trait_file)
 stopifnot(nrow(phenotype) == 303L)
 stopifnot(uniqueN(phenotype$Taxa) == 303L)
 stopifnot(!"YoGI_342" %in% phenotype$Taxa)
+stopifnot("Awn" %in% names(phenotype), all(phenotype[["Awn"]] %in% 0:1))
 
 traits <- data.frame(
   `Plant height` = phenotype$Plant_height_node,
@@ -25,7 +26,7 @@ traits <- data.frame(
   `Spike length` = phenotype$Spike_length,
   `Spikelet number` = phenotype$Spikelet_number,
   `Plant height with spike` = phenotype$Plant_height_spike,
-  `Awn` = phenotype$Awn_check,
+  `Awn` = phenotype[["Awn", exact = TRUE]],
   check.names = FALSE
 )
 stopifnot(complete.cases(traits))

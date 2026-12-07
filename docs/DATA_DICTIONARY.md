@@ -4,7 +4,7 @@
 
 `data/phenotypes/YoGI_traits_303.tsv`
 
-One row per accession. `Taxa` is the YoGI accession identifier. Trait columns use the analysis names: `Plant_height_node`, `Peduncle_length`, `Leaf_length`, `Spike_number`, `Spike_length`, `Spikelet_number`, `Plant_height_spike`, and `Awn`. `Awn_check` is retained for provenance but is not treated as an additional trait in the manuscript.
+One row per accession. `Taxa` is the YoGI accession identifier. Trait columns use the analysis names: `Plant_height_node`, `Peduncle_length`, `Leaf_length`, `Spike_number`, `Spike_length`, `Spikelet_number`, `Plant_height_spike`, and `Awn`. Use `Awn` (1 = present, 0 = absent) for awn presence in all analyses.
 
 `data/phenotypes/Figure2_source_data_303.csv`
 
